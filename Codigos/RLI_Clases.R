@@ -10,7 +10,7 @@ setwd(dirfolder)
 token <- "QkqZt35of6w4oR6e11d2uME7ZPR9n61gdFsS"
 
 # Cargar datos de especies endémicas
-sp_endemicas <- read.csv2("C:/Users/walter.garcia/Downloads/RLI/RLI/RLI/data/table_2024-07-22-18-20-41.csv")
+sp_endemicas <- read.csv2("table_2024-07-22-18-20-41.csv") #se debe actualizar al año 2027, tabla generada por UICN actualizada 
 colnames(sp_endemicas)[2] <-"scientific_name"
 sp_endemicas <- sp_endemicas[,2] 
 
