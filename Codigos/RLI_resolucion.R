@@ -4,7 +4,7 @@ library(tibble)
 library(ggplot2)
 
 
-df <- read.csv("C:/Users/walter.garcia/Documents/RLI/data/resolucion.csv", stringsAsFactors = FALSE, sep = ";")
+df <- read.csv("resolucion.csv", stringsAsFactors = FALSE, sep = ";") #ultizar lista de resolucion y mantener actualizada
 
 
 # Species como nombres de fila
