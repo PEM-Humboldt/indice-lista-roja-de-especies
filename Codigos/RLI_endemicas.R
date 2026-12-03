@@ -33,7 +33,7 @@ str(IUCN_sp_col) ##cambio rl_sp_country
 
 
 # cargar listado de especies endemicas
-sp_endemicas <- read.csv2("C:/Users/walter.garcia/Downloads/RLI/RLI/RLI/data/table_2024-07-22-18-20-41.csv")
+sp_endemicas <- read.csv2("table_2024-07-22-18-20-41.csv") #usar los datos de los endemicas
 
 #usar nombre cientifico 
 colnames(sp_endemicas)[2] <-"scientific_name"
